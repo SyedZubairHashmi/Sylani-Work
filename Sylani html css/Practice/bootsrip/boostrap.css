@@ -1,0 +1,16 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color: black !important;
+}
+.container-fluid{
+    background-color: rgb(214, 126, 126) !important;
+    color: white !important;
+}
+.card-group{
+    padding: 10px;
+    background-color: black;
+}

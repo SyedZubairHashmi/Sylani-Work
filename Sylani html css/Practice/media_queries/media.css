@@ -1,0 +1,23 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.cards{
+    background-color: rgb(23, 23, 156);
+    height: 100px;
+    width: 50%;
+    border: solid 2px;
+}
+
+.papa{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+@media(min-width: 400px)  and (max-width: 600px){
+    .card{
+        min-width: 20%;
+    }
+    
+}

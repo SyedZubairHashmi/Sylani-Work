@@ -1,0 +1,54 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    
+}
+#parent{
+    border: 2px solid black;
+    height: 400px;
+    display: flex;   /*    all come in row */
+    flex-wrap: wrap;  /*it hold all data in one pocket and not to allow overflow if with reduce so it go to next line*/
+    /* justify-content: center;       /*it become all content in this div in centere */
+      /* justify-content: space-around;            it space around the following content in this div */
+     /* justify-content: space-evenly;           it give space equally */
+    /*align-items: end;                 it take all content at bottom of the following div  */
+    /* align-items: center;        it take all content at centre of the following div */ 
+    /* flex-direction: column; */
+    /* justify-content: center; */
+    /* justify-content: space-between;                    it give space only between boxes */
+    /* align-items: center; */
+    /* we also use column and column reverse and row  and row-reverse by flex direction to make content in row and column */
+    /* flex-direction: column-reverse; */
+    gap: 10px;
+}
+
+.box{
+    height: 50px;
+    width: 50px;
+    background-color:brown;
+    border: 1px solid yellow;
+    /* display: inline-block; */
+    flex: 1;
+    /* min-width: 200px; */
+    /* flex-basis: 200px;        */         /* it hold the data or element to 200px not reduce the size from 200px mostly use in responsive*/
+}
+
+/* #one{
+    flex: 2;
+}
+#three{
+    flex: 2;
+} */
+
+#one{
+    align-self: flex-end;
+    order: 3;
+}
+#two{
+    align-self: center;
+    order: 4;
+}
+#three{
+    align-self: flex-start;
+    order: -1;
+}

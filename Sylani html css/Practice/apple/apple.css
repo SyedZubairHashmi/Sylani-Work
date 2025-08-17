@@ -1,0 +1,23 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+#navbar{
+    background-color: black;
+}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    width: 70%;
+    color: wheat;
+
+}
+#section1{
+    background-image: url(../1.jpg);
+    height: 100hv;
+    width: 100vh;
+
+}

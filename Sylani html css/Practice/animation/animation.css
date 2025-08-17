@@ -1,0 +1,86 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    
+}
+#box1{
+    background-color: blue;
+    height: 150px;
+    width: 150px;
+    transform: translate(25px , 20px);     /*move elemnet from current to x and y axis */
+    transform: scale(01);        /*it select size by scale 1 = current size 2 will double size*/
+    transform: skewX(180deg);   /*it skew on x axis*/
+    transition: transform 2s;
+}
+#box1:hover{
+    transform: rotate(125deg);              /*it rotate the following thind in degree*/
+    transform-origin: right center ;
+}
+#box1 img{
+    height: 100%;
+    width: 100%;
+
+}
+#box2{
+    
+    background-color: blue;
+    height: 150px;
+    width: 150px;
+    transition: transform 2s;
+   
+}
+#box2 img{
+    height: 100%;
+    width: 100%;
+   
+
+}
+#box2:hover{
+    transform: rotate(360deg);              /*it rotate the following thind in degree*/
+   
+}
+#main{
+    position: absolute;
+    width: 100%;
+    height: 500px;
+}
+#box3{
+    
+
+    height: 350px;
+    width: 350px;
+    
+   
+}
+
+#wheel{
+    height: 100%;
+    width: 100%;
+   position: relative;
+
+}
+#wheel img{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+   
+
+}
+
+#spin-arrow{
+    height: 200px;
+    width: 100%;
+    position: absolute;
+}
+#spin-arrow img{
+    height: 100%;
+    width: 100%;
+}
+.section1{
+    height: 500px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
